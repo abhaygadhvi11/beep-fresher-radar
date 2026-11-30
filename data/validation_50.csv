@@ -38,14 +38,14 @@ ID,Company,Job Title,Raw Location,Ground Truth Role,Predicted Role,Role Match?,G
 37,MongoDB,Associate TSE,Gurugram,Backend Engineer,Backend Engineer,YES,Other India,Other India,YES,YES,Clean exact match
 38,MongoDB,Real Estate Analyst,Bengaluru; Gurugram,Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 39,MongoDB,Salesforce Developer III,Gurugram,Non-Tech / Operations,Non-Tech / Operations,YES,Other India,Other India,YES,YES,Clean exact match
-40,MongoDB,Technical Services Engineer,Bengaluru,Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+40,MongoDB,Technical Services Engineer,Bengaluru; Gurugram,Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 41,NielsenIQ,Audio Video Engineer,"Chennai, TN, India",Backend Engineer,Backend Engineer,YES,Chennai,Chennai,YES,YES,Clean exact match
 42,NielsenIQ,Cartographer,"Vadodara, GJ, India",Backend Engineer,Backend Engineer,YES,Other India,Other India,YES,YES,Clean exact match
-43,NielsenIQ,"Engineer, IAM with GCP & Azure (must have)","Chennai, TN, India",Backend Engineer,Backend Engineer,YES,Chennai,Chennai,YES,YES,Clean exact match
+43,NielsenIQ,"Expert (Azure Data Factory, Fabric and SQL preferred)","Chennai, TN, India",Data & AI / ML,Data & AI / ML,YES,Chennai,Chennai,YES,YES,Clean exact match
 44,NielsenIQ,"Software Engineer (Python, GenAI, FastAPi)","Chennai, TN, India",Data & AI / ML,Data & AI / ML,YES,Chennai,Chennai,YES,YES,Clean exact match
 45,NielsenIQ,"Software Engineer (python,Django,Pandas/ Polars)","Chennai, TN, India",Backend Engineer,Backend Engineer,YES,Chennai,Chennai,YES,YES,Clean exact match
-46,NielsenIQ,Technical Support Specialist,"Pune, MH, India",Non-Tech / Operations,Non-Tech / Operations,YES,Pune,Pune,YES,YES,Clean exact match
-47,Okta,Benefits Operations Specialist,Bengaluru,Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-48,Okta,"Enterprise Account Executive, Bengaluru","Bengaluru, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-49,Okta,Workday Extend Developer,"Bengaluru, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-50,PubMatic,Business Intelligence Associate,"Pune, IN",Backend Engineer,Backend Engineer,YES,Pune,Pune,YES,YES,Clean exact match
+46,NielsenIQ,eData Governance,"Vadodara, GJ, India",Data & AI / ML,Data & AI / ML,YES,Other India,Other India,YES,YES,Clean exact match
+47,Okta,Commercial Account Executive,"Bengaluru, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+48,Okta,"Enterprise Account Executive, Mumbai","Mumbai, India",Data & AI / ML,Data & AI / ML,YES,Mumbai,Mumbai,YES,YES,Clean exact match
+49,PubMatic,Business Intelligence Associate,"Pune, IN",Backend Engineer,Backend Engineer,YES,Pune,Pune,YES,YES,Clean exact match
+50,PubMatic,"Programmatic Trading Specialist, APAC","Gurugram, IN",Non-Tech / Operations,Non-Tech / Operations,YES,Other India,Other India,YES,YES,Clean exact match

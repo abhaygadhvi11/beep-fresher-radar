@@ -1,32 +1,6 @@
 [
   {
-    "id": "beep-job-069",
-    "title": "People Operations Intern",
-    "company": "FamPay",
-    "location": "Bengaluru",
-    "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
-    "source": "FamPay (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "About Fam (previously FamPay)\n\nFam is India’s first payments app for everyone above 11. FamApp helps make online and offline payments through UPI and FamCard. We are on a mission to raise a new, financially aware generation, and drive 250 million+ young users in India to kickstart their financial journey super early in their life.\n\nWe’re reimagining how the next generation experiences fintech—going beyond payments to build a lifestyle brand that blends money, identity, and everyday experiences into one seamless, intuitive journey.\n\nFounded in 2019 by IIT Roorkee alumni, Fam is backed by some of the most respected investors around the world like Elevation Capital, Y-Combinator, Peak XV (Sequo",
-    "job_type": "Internship",
-    "experience_level": "0 YOE",
-    "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "posted_at": "2026-10-27",
-    "canonical_url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
-    "dedup_hash": "1311efe4c5c5",
-    "role": "Non-Tech / Operations",
-    "city": "Bengaluru",
-    "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-072",
+    "id": "beep-job-070",
     "title": "Security Engineer Intern",
     "company": "FamPay",
     "location": "Bengaluru",
@@ -78,33 +52,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-094",
-    "title": "Software Development Engineer Intern",
-    "company": "HackerRank",
-    "location": "Onsite in Bangalore",
-    "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-    "source": "HackerRank (Greenhouse ATS)",
-    "ats_type": "Greenhouse ATS",
-    "description": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next. • Software has entered an era where humans and AI build side by side. As this shift accelerates, the definition of strong technical talent is changing. We give companies better ways to identify and invest in next-generation skills. • People at HackerRank care deeply about the impact of their work and sweat the small details so our customers can be wildly successful with products they genuinely love to use. We move wi",
-    "job_type": "Internship",
-    "experience_level": "0 YOE",
-    "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "posted_at": "2026-10-01",
-    "canonical_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-    "dedup_hash": "a76b5aa943c4",
-    "role": "Backend Engineer",
-    "city": "Bengaluru",
-    "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-232",
+    "id": "beep-job-234",
     "title": "IT Audit",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -156,7 +104,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-023",
+    "id": "beep-job-022",
     "title": "Asst. Manager_Plant Controlling (ChiP/CTG)",
     "company": "Bosch",
     "location": "Oragadam, TN, India",
@@ -182,14 +130,14 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-044",
+    "id": "beep-job-042",
     "title": "SAP Functional SME",
     "company": "Databricks",
     "location": "Bengaluru, India",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8688851002",
     "source": "Databricks (Official Portal)",
     "ats_type": "Official Portal",
-    "description": "GAQ226R76 • About Databricks • At Databricks, our mission is to help data teams solve the world's toughest problems—and that begins with empowering our own employees with exceptional internal products. The Databricks IT organization is a product-led engineering team building intelligent, AI-powered platforms that simplify how work gets done across the company. For Finance, our vision is to eliminate manual, repetitive work by automating complex business processes, surfacing actionable insights, and orchestrating end-to-end workflows. We are reimagining finance operations so teams spend less time processing transactions, chasing approvals, and resolving exceptions, and more time delivering st",
+    "description": "GAQ226R76 • About Databricks • At Databricks, our mission is to help data teams solve the world's toughest problems—and that begins with empowering our own employees with exceptional internal products. The Databricks IT organisation is a product-led engineering team building intelligent, AI-powered platforms that simplify how work gets done across the company. For Finance, our vision is to eliminate manual, repetitive work by automating complex business processes, surfacing actionable insights, and orchestrating end-to-end workflows. We are reimagining finance operations, so teams spend less time processing transactions, chasing approvals, and resolving exceptions, and more time delivering s",
     "job_type": "Internship",
     "experience_level": "0 YOE",
     "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
@@ -208,7 +156,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-083",
+    "id": "beep-job-081",
     "title": "Content - Intern",
     "company": "Groww",
     "location": "Bengaluru, India",
@@ -234,7 +182,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-101",
+    "id": "beep-job-100",
     "title": "Associate Software Development Engineer (SDE) Intern",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -260,7 +208,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-122",
+    "id": "beep-job-121",
     "title": "Data Scientist III (Team- Valmo)",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -286,7 +234,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-128",
+    "id": "beep-job-127",
     "title": "Trainee - Recruitment Coordinator",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -312,7 +260,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-149",
+    "id": "beep-job-148",
     "title": "Software Engineer 3 - Enterprise Architecture",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -339,7 +287,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-151",
+    "id": "beep-job-149",
     "title": "Specialist, Sales Performance",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -363,7 +311,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-157",
+    "id": "beep-job-155",
     "title": "Analyst – Global Income Tax",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -389,7 +337,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-165",
+    "id": "beep-job-163",
     "title": "Expert",
     "company": "NielsenIQ",
     "location": "Vadodara, GJ, India",
@@ -415,7 +363,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-172",
+    "id": "beep-job-170",
     "title": "Product Analyst",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -429,32 +377,6 @@
     "posted_at": "2026-12-03",
     "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165126379",
     "dedup_hash": "aab65e1e73eb",
-    "role": "Data & AI / ML",
-    "city": "Chennai",
-    "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "skills": [
-      "Python",
-      "SQL",
-      "Git"
-    ],
-    "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Chennai' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-187",
-    "title": "Visualization Analyst",
-    "company": "NielsenIQ",
-    "location": "Chennai, TN, India",
-    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000161764785",
-    "source": "NielsenIQ (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Job Summary • We are seeking a creative and detail-oriented Visualization Analyst to design compelling, professional presentations that communicate ideas clearly, align with our NIQ brand identity, and influence audiences. You will collaborate with internal teams to support strategic initiatives, from executive meetings and investor decks to sales pitches and internal communications. • Key Responsibilities • Design visually engaging and brand-consistent PowerPoint and Google Slides . • Create visually engaging, brand-consistent flyers and promotional materials using Adobe Creative Suite , etc. • Collaborate with executives, marketers, and subject matter experts to translate complex ideas int",
-    "job_type": "Internship",
-    "experience_level": "0 YOE",
-    "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "posted_at": "2026-11-16",
-    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000161764785",
-    "dedup_hash": "ce366482cc8a",
     "role": "Data & AI / ML",
     "city": "Chennai",
     "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
@@ -494,32 +416,6 @@
   },
   {
     "id": "beep-job-037",
-    "title": "contact centre platform specialist",
-    "company": "CRED",
-    "location": "bengaluru",
-    "url": "https://jobs.lever.co/cred/9db9ef42-d80c-4a80-a872-09d5c9f1a38e",
-    "source": "CRED (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "Exciting tech opportunity at CRED (bengaluru). Ideal for college students and freshers.",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-24",
-    "canonical_url": "https://jobs.lever.co/cred/9db9ef42-d80c-4a80-a872-09d5c9f1a38e",
-    "dedup_hash": "1881906adbdc",
-    "role": "Non-Tech / Operations",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-038",
     "title": "credit card bill payments growth",
     "company": "CRED",
     "location": "bengaluru",
@@ -545,7 +441,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-039",
+    "id": "beep-job-038",
     "title": "fraud analytics engineer",
     "company": "CRED",
     "location": "bengaluru",
@@ -571,33 +467,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-040",
-    "title": "long form content writer/editor",
-    "company": "CRED",
-    "location": "bengaluru",
-    "url": "https://jobs.lever.co/cred/84aa0489-b7e1-4670-bfa9-7a9654197cc3",
-    "source": "CRED (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "Exciting tech opportunity at CRED (bengaluru). Ideal for college students and freshers.",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-08-18",
-    "canonical_url": "https://jobs.lever.co/cred/84aa0489-b7e1-4670-bfa9-7a9654197cc3",
-    "dedup_hash": "57bfa2a8854c",
-    "role": "Non-Tech / Operations",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-041",
+    "id": "beep-job-039",
     "title": "product design",
     "company": "CRED",
     "location": "bengaluru",
@@ -623,7 +493,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-049",
+    "id": "beep-job-047",
     "title": "AI Tool Admin",
     "company": "Elastic",
     "location": "Bangalore, India",
@@ -649,7 +519,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-050",
+    "id": "beep-job-048",
     "title": "Associate, Marketing Operations",
     "company": "Elastic",
     "location": "Bangalore, India",
@@ -675,7 +545,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-051",
+    "id": "beep-job-049",
     "title": "Associate, Marketing Technology",
     "company": "Elastic",
     "location": "Bangalore, India",
@@ -701,7 +571,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-052",
+    "id": "beep-job-050",
     "title": "Enterprise Account Executive (BFSI)",
     "company": "Elastic",
     "location": "Mumbai, India",
@@ -727,33 +597,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-053",
-    "title": "Marketing Coordinators, AMER (Fixed Term)",
-    "company": "Elastic",
-    "location": "Bangalore, India",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8263255&gh_jid=8263255",
-    "source": "Elastic (Official Portal)",
-    "ats_type": "Official Portal",
-    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. • What is The Role • We are actively looking for a marketing profess",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-10-08",
-    "canonical_url": "https://jobs.elastic.co/jobs?gh_jid=8263255&gh_jid=8263255",
-    "dedup_hash": "da5fd2a5b84c",
-    "role": "Non-Tech / Operations",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-054",
+    "id": "beep-job-051",
     "title": "Marketplace Deal Operations Specialist, EMEA",
     "company": "Elastic",
     "location": "Bangalore, India",
@@ -779,7 +623,59 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-066",
+    "id": "beep-job-052",
+    "title": "Site Reliability Engineer, Platform Infrastructure",
+    "company": "Elastic",
+    "location": "Australia; India",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
+    "source": "Elastic (Official Portal)",
+    "ats_type": "Official Portal",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. • What is The Role: • Platform Infrastructure provides the infrastru",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-07",
+    "canonical_url": "https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046",
+    "dedup_hash": "ec195c1db005",
+    "role": "DevOps / Cloud",
+    "city": "Other India",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'DevOps / Cloud' based on title keywords and 'Other India' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-053",
+    "title": "Software Engineer, Platform Infrastructure",
+    "company": "Elastic",
+    "location": "India",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
+    "source": "Elastic (Official Portal)",
+    "ats_type": "Official Portal",
+    "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. • What is The Role: • Platform Infrastructure provides the infrastru",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
+    "dedup_hash": "701a20b80591",
+    "role": "DevOps / Cloud",
+    "city": "Other India",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'DevOps / Cloud' based on title keywords and 'Other India' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-065",
     "title": "Data Analyst",
     "company": "FamPay",
     "location": "Bengaluru",
@@ -805,7 +701,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-067",
+    "id": "beep-job-066",
     "title": "Data Engineer (SDE 2)",
     "company": "FamPay",
     "location": "Bengaluru",
@@ -831,7 +727,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-068",
+    "id": "beep-job-067",
     "title": "People Operations Associate",
     "company": "FamPay",
     "location": "Bengaluru",
@@ -857,7 +753,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-070",
+    "id": "beep-job-068",
     "title": "SDE 2 Infra",
     "company": "FamPay",
     "location": "Bengaluru",
@@ -883,7 +779,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-071",
+    "id": "beep-job-069",
     "title": "Security Engineer 2",
     "company": "FamPay",
     "location": "Bengaluru",
@@ -909,7 +805,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-074",
+    "id": "beep-job-072",
     "title": "Enterprise Applications Developer, Enterprise AI",
     "company": "GitLab",
     "location": "Bangalore, India",
@@ -935,7 +831,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-075",
+    "id": "beep-job-073",
     "title": "Intermediate Backend Engineer , Security Factory",
     "company": "GitLab",
     "location": "Bangalore, India",
@@ -961,7 +857,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-076",
+    "id": "beep-job-074",
     "title": "People Systems Engineer",
     "company": "GitLab",
     "location": "Bangalore, India; Remote, Poland",
@@ -987,7 +883,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-077",
+    "id": "beep-job-075",
     "title": "Recruiter, R&D (APJ)",
     "company": "GitLab",
     "location": "Bangalore, India",
@@ -1013,7 +909,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-078",
+    "id": "beep-job-076",
     "title": "Release Engineer, Salesforce",
     "company": "GitLab",
     "location": "Bangalore, India",
@@ -1039,7 +935,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-079",
+    "id": "beep-job-077",
     "title": "Software Engineer, Delivery : Release",
     "company": "GitLab",
     "location": "Bangalore, India",
@@ -1065,7 +961,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-080",
+    "id": "beep-job-078",
     "title": "Strategic Account Executive - India",
     "company": "GitLab",
     "location": "Remote, India",
@@ -1091,7 +987,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-081",
+    "id": "beep-job-079",
     "title": "Threat Research Engineer",
     "company": "GitLab",
     "location": "Bangalore, India",
@@ -1247,7 +1143,33 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-096",
+    "id": "beep-job-094",
+    "title": "Software Development Engineer in Test II",
+    "company": "HackerRank",
+    "location": "Hybrid in Bangalore, India",
+    "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8155938",
+    "source": "HackerRank (Greenhouse ATS)",
+    "ats_type": "Greenhouse ATS",
+    "description": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next. • Software has entered an era where humans and AI build side by side. As this shift accelerates, the definition of strong technical talent is changing. We give companies better ways to identify and invest in next-generation skills. • People at HackerRank care deeply about the impact of their work and sweat the small details so our customers can be wildly successful with products they genuinely love to use. We move wi",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-09-01",
+    "canonical_url": "https://job-boards.greenhouse.io/hackerrank/jobs/8155938",
+    "dedup_hash": "2a288de805fe",
+    "role": "QA / Testing",
+    "city": "Bengaluru",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'QA / Testing' based on title keywords and 'Bengaluru' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-095",
     "title": "Talent Acquisition Partner",
     "company": "HackerRank",
     "location": "Hybrid in Bangalore, India",
@@ -1534,6 +1456,32 @@
   },
   {
     "id": "beep-job-211",
+    "title": "Content - Telco (Business Development)",
+    "company": "Paytm",
+    "location": "Noida, Uttar Pradesh",
+    "url": "https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923",
+    "source": "Paytm (Lever ATS)",
+    "ats_type": "Lever ATS",
+    "description": "About Paytm\nPaytm is India's leading mobile payments and financial services distribution company. As a pioneer of the mobile QR payments revolution, Paytm enables small businesses and consumers through innovative technology and digital\nsolutions.\nRole Overview\nWe are looking for enthusiastic and detail-oriented candidates to join our Content Team. The role involves content onboarding, partner coordination, content acquisition, research, and operational support. The ideal candidate should have excellent communication skills, strong follow-up capabilities, and the ability to manage multiple activities efficiently.\nKey Responsibilities\n• Identify and acquire new content partners through researc",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-07",
+    "canonical_url": "https://jobs.lever.co/paytm/c42f8700-4d2f-4278-9046-328c1a5ae923",
+    "dedup_hash": "0d1078496619",
+    "role": "Non-Tech / Operations",
+    "city": "Delhi NCR",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Delhi NCR' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-212",
     "title": "Credit Risk Analyst",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1559,7 +1507,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-212",
+    "id": "beep-job-213",
     "title": "Customer Support Associate",
     "company": "Paytm",
     "location": "Mumbai, Maharashtra",
@@ -1585,7 +1533,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-213",
+    "id": "beep-job-214",
     "title": "Customer Support Associate- Paytm Money",
     "company": "Paytm",
     "location": "Mumbai, Maharashtra",
@@ -1611,7 +1559,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-214",
+    "id": "beep-job-215",
     "title": "DGM-Legal Contracts",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1637,7 +1585,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-215",
+    "id": "beep-job-216",
     "title": "Data Analyst- Finance",
     "company": "Paytm",
     "location": "Bangalore, Karnataka",
@@ -1663,7 +1611,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-216",
+    "id": "beep-job-217",
     "title": "Employee investigations/Forensics",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1689,7 +1637,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-217",
+    "id": "beep-job-218",
     "title": "Field Facilitator - Digital & Financial Literacy - 6 months Contractual",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1715,7 +1663,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-218",
+    "id": "beep-job-219",
     "title": "Financial Analyst - AM - Lending",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1741,7 +1689,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-219",
+    "id": "beep-job-220",
     "title": "Forward Deployed Engineer",
     "company": "Paytm",
     "location": "Bangalore, Karnataka, Noida, Uttar Pradesh",
@@ -1767,7 +1715,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-221",
+    "id": "beep-job-222",
     "title": "GM/DGM - Telco Sales (Africa & LATAM  Markets)",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1793,7 +1741,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-222",
+    "id": "beep-job-223",
     "title": "Graphic Designer",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1819,7 +1767,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-223",
+    "id": "beep-job-224",
     "title": "Growth Affiliates-Paytm Money",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh, Bangalore, Karnataka",
@@ -1845,7 +1793,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-224",
+    "id": "beep-job-225",
     "title": "Growth Management & Analytics- Recharges & Utilities I Exp- 4-6 Years",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh, Gurugram, Haryana, Bangalore, Karnataka",
@@ -1871,7 +1819,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-225",
+    "id": "beep-job-226",
     "title": "Growth Management - CVM",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1897,7 +1845,33 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-226",
+    "id": "beep-job-227",
+    "title": "Growth Management - Growth PML | Experience : 5 -12 yrs",
+    "company": "Paytm",
+    "location": "Bangalore, Karnataka, Mumbai, Maharashtra",
+    "url": "https://jobs.lever.co/paytm/67578bea-cf66-490d-a8ad-a18de8d86754",
+    "source": "Paytm (Lever ATS)",
+    "ats_type": "Lever ATS",
+    "description": "About Paytm Group:\nPaytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm's mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology.\nAbout the Role:\nWe are looking for a highly driven and analytical Senior Growth Lead to own and scale growth initiatives across our wealth and investment products. This role will be responsible for driving customer acquisition, activation, engagement, retention, and repeat investments through data-driven experimentation, lifecycle marke",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-09-15",
+    "canonical_url": "https://jobs.lever.co/paytm/67578bea-cf66-490d-a8ad-a18de8d86754",
+    "dedup_hash": "aa98df2dea9f",
+    "role": "Data & AI / ML",
+    "city": "Bengaluru",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "Python",
+      "SQL",
+      "Git"
+    ],
+    "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Bengaluru' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-228",
     "title": "Growth Management - Telco I Experience 2-4 Years",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1923,7 +1897,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-227",
+    "id": "beep-job-229",
     "title": "Growth Management- DGM/ GM- Lending EMI",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1949,7 +1923,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-228",
+    "id": "beep-job-230",
     "title": "Growth Management- User Growth I Exp- 4- 6 Years",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -1975,7 +1949,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-230",
+    "id": "beep-job-232",
     "title": "Growth Operations -Paytm Money",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh, Bangalore, Karnataka",
@@ -2001,7 +1975,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-231",
+    "id": "beep-job-233",
     "title": "HR Business Partner - Noida",
     "company": "Paytm",
     "location": "Noida, Uttar Pradesh",
@@ -2024,58 +1998,6 @@
       "Node.js"
     ],
     "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Delhi NCR' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-233",
-    "title": "IT Procurement",
-    "company": "Paytm",
-    "location": "Noida, Uttar Pradesh",
-    "url": "https://jobs.lever.co/paytm/3f86f13d-14a1-42b6-a36f-b238325c7ff8",
-    "source": "Paytm (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "Position Summary:\n\nWe are seeking an experienced and result-oriented IT Procurement Professional\nwith 5-7 years of proven expertise for strategic sourcing and procurement of IT\nproducts and services. The ideal candidate will have strong expertise in procuring IT hardware, software, cloud services, SaaS applications, cybersecurity solutions, telecommunications, and professional services. The role requires end-to-end ownership of procurement activities, supplier relationship management, commercial negotiations, contract management, and stakeholder engagement while ensuring cost optimization, regulatory compliance, and procurement governance.\n\nKey Responsibilities:\n\nStrategic Procurement & Sour",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-07-21",
-    "canonical_url": "https://jobs.lever.co/paytm/3f86f13d-14a1-42b6-a36f-b238325c7ff8",
-    "dedup_hash": "7307e04a4e80",
-    "role": "Backend Engineer",
-    "city": "Delhi NCR",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Delhi NCR' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-234",
-    "title": "IT Procurement (Europe/EMEA Market)",
-    "company": "Paytm",
-    "location": "Noida, Uttar Pradesh",
-    "url": "https://jobs.lever.co/paytm/324abad0-0cfa-44bc-bef3-210150b50239",
-    "source": "Paytm (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "Position Summary:\n\nWe are seeking a dynamic and experienced IT Procurement Professional with 8–10 years of proven expertise in strategic IT procurement, including substantial experience managing procurement activities across the European region. The ideal candidate will have a strong track record of leading end-to-end sourcing initiatives for IT hardware, software, cloud technologies, SaaS applications, telecommunications, and technology services. This role requires expertise in strategic sourcing, supplier relationship management, contract\nnegotiations, cost optimization, and procurement governance, while ensuring compliance with organizational policies and applicable European regulatory re",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-07-21",
-    "canonical_url": "https://jobs.lever.co/paytm/324abad0-0cfa-44bc-bef3-210150b50239",
-    "dedup_hash": "c7643c3feb87",
-    "role": "Backend Engineer",
-    "city": "Delhi NCR",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Delhi NCR' based on detected location match.",
     "tagger_engine": "heuristic_fallback"
   },
   {
@@ -2519,32 +2441,6 @@
   },
   {
     "id": "beep-job-019",
-    "title": "Application SW Dev Experts, Matlab Modelling",
-    "company": "Bosch",
-    "location": "bangalore, India",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163697168",
-    "source": "Bosch (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Develop and maintain BCM application features using MATLAB/Simulink following MBD guidelines. • Implement body domain functions like -lighting, access, wipers, comfort, power distribution etc.. • Ensure model quality, modularity, and reuse across projects and OEM programs. • Perform MIL/simulation-based validation and support early defect detection.Align models with AUTOSAR Classic SWC concepts and support integration activities. • Contribute to ISO 26262 safety and ASPICE SWE2/SWE3-compliant development.Support standardization, asset reuse, and cross-functional collaboration. • B.Tech • 8-15 yrs",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-25",
-    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163697168",
-    "dedup_hash": "3be6e6292cf9",
-    "role": "Backend Engineer",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-020",
     "title": "Application SW Developer (Model-based) for Steering Platform",
     "company": "Bosch",
     "location": "Coimbatore, TN, India",
@@ -2570,7 +2466,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-021",
+    "id": "beep-job-020",
     "title": "Assistant Manager_eAxle System engineer",
     "company": "Bosch",
     "location": "Bengaluru, Karnataka, India",
@@ -2596,7 +2492,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-022",
+    "id": "beep-job-021",
     "title": "Assistant Manager_eAxle validation engineer",
     "company": "Bosch",
     "location": "Bengaluru, Karnataka, India",
@@ -2622,7 +2518,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-024",
+    "id": "beep-job-023",
     "title": "Audio Signal processing expert",
     "company": "Bosch",
     "location": "coimbatore, India",
@@ -2646,7 +2542,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-025",
+    "id": "beep-job-024",
     "title": "Audio techstack: Automotive Android and QNX developer",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2672,7 +2568,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-026",
+    "id": "beep-job-025",
     "title": "Automotive Systems Diagnostic and troubleshooting Engineer (Grade X & OTX/ODX)",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2698,33 +2594,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-027",
-    "title": "Automotive software specialist- C/C++",
-    "company": "Bosch",
-    "location": "bangalore, India",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163849458",
-    "source": "Bosch (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Location: Bangalore • Mandatory Skills: Good hands-on expertise in C++, OOAD, Design Patterns, UML (Enterprise Architect)Domain and System knowledge on Automotive Domain • Strong understanding of Design Patterns, Objected oriented programming and UML (Enterprise Architect)Working experience application development in embedded multi-threaded/ multi process environment • Working experience in Linux/Android middleware/QNX/AUTOSAR/ Adaptive AUTOSARAbility to analyze and provide resolution for complex software problems • Working with Generative AI Desirable Skills FOTA and Download SW development & FOTA Update for distributed systems • Experience in scripting using perl, shell, lua and pythonKnow",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-26",
-    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163849458",
-    "dedup_hash": "029ef32284b9",
-    "role": "Backend Engineer",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-028",
+    "id": "beep-job-026",
     "title": "Autosar Communication engineer",
     "company": "Bosch",
     "location": "hosur road bangalore, India",
@@ -2750,7 +2620,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-029",
+    "id": "beep-job-027",
     "title": "BBM_SAPSD_S4HANA_Consultant",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2776,7 +2646,32 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-030",
+    "id": "beep-job-028",
+    "title": "BGSW_2026_React & Python Stack",
+    "company": "Bosch",
+    "location": "bangalore, India",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165908939",
+    "source": "Bosch (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "Roles & Responsibilities : • Ensuring to write effective Python and React JS codes. • Ensuring the data exchange between the user interface and server side. • Debugging applications to ensure their smooth working • Designing and implementation of various features in many of the applications • Answering to their superiors about the latest work that they are performing • Need to understand the requirements of the client. • Need to prioritize the various features requested by the client and implement them. • Must design and get approval on various components of a website from the client. • Customer interaction and reporting. • Educational qualification: • University degrees at bachelor level in",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165908939",
+    "dedup_hash": "ef0d16728270",
+    "role": "Frontend Engineer",
+    "city": "Bengaluru",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "Python",
+      "React"
+    ],
+    "reasoning": "Tagged as 'Frontend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-029",
     "title": "BGSW_2026_SAP_ARIBA",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2802,33 +2697,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-031",
-    "title": "BGSW_2026_SAP_CONTROLLING_SME",
-    "company": "Bosch",
-    "location": "hosur road bangalore, India",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156229748",
-    "source": "Bosch (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Roles & Responsibilities : • The SAP Controlling (CO) SME will serve as a subject matter expert for SAP S/4HANA Controlling solutions, driving enterprise-wide finance transformation initiatives, solution governance, and process optimization across global programs. • The role requires strong functional expertise combined with hands-on delivery capability. The SME is expected to independently lead complex solution areas while also collaborating effectively with cross-functional teams, business stakeholders, system integrators, and global delivery teams. • The SME will play a critical role in solution architecture, business process consulting, fit-gap analysis, process harmonization, and end-to",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-10-19",
-    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000156229748",
-    "dedup_hash": "46c0cea7ac39",
-    "role": "Backend Engineer",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-032",
+    "id": "beep-job-030",
     "title": "BGSW_2026_SAP_HCM_Payroll&Time",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2854,7 +2723,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-033",
+    "id": "beep-job-031",
     "title": "BGSW_2026_SAP_HCM_SuccessFactors_Solution_Expert",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2880,33 +2749,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-034",
-    "title": "BGSW_2026_SAP_MDG_TechnoFunctional_Developer",
-    "company": "Bosch",
-    "location": "bangalore, India",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158726258",
-    "source": "Bosch (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Roles & Responsibilities : • Role: Lead the design and delivery of SAP MDG solutions, with MDG technical as the core skill and full configuration knowledge. • Must-have requirements: • Minimum 4 to 7 years of SAP MDG development experience. • Strong ABAP skills (OO ABAP, enhancements) • Hands-on expertise in workflow design and change request handling (CR types, rule-based workflow, multi-step approvals). • Good knowledge of MDG BAdIs (validation, derivation, data model, UI, and replication), plus data modeling, DRF, and key mapping. • Strong MDG configuration knowledge (data models, UI modeling, process modeling, governance rules). • Educational qualification: • Experience : • 4-7 • Mandato",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-10-30",
-    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000158726258",
-    "dedup_hash": "56f77a29b18b",
-    "role": "Backend Engineer",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-035",
+    "id": "beep-job-032",
     "title": "BGSW_2026_SAP_PDM_Consultant",
     "company": "Bosch",
     "location": "bangalore, India",
@@ -2930,7 +2773,85 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-042",
+    "id": "beep-job-033",
+    "title": "BGSW_2026_SAP_SD_JIT",
+    "company": "Bosch",
+    "location": "bangalore, India",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156722473",
+    "source": "Bosch (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "Roles & Responsibilities : • Strong experience in SAP SD, MM, JIT/JIS • Analysis of incidents and providing solutions for problem resolution; debugging may be required in certain cases • Supporting the business/specialist departments with process-related queries and understanding issues across the process chain • Shift-based support, including third-party management for critical incidents, in accordance with SLA response times • Experience with call-off control for JIT inbound/outbound, including status/action flows • Experience with EDI scenarios as per VDA standards • Several years of experience in the logistics domain • Educational qualification: • Experience : • 8-10 • Mandatory/requires",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-10-21",
+    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000156722473",
+    "dedup_hash": "617d59323ac8",
+    "role": "Backend Engineer",
+    "city": "Bengaluru",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-034",
+    "title": "BGSW_2026_Solidworks_Process management",
+    "company": "Bosch",
+    "location": "pune, India",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160601208",
+    "source": "Bosch (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "Roles & Responsibilities : • Key Responsibilities • 1. CAD Administration (SolidWorks) • Manage, configure, and support CAD environments (SolidWorks). • Handle CAD customizations, templates, start parts, library objects, and configuration files. • Troubleshoot CAD issues related to modeling, assemblies, drawings, and performance. • Support CAD-Windchill integration through PTC Workgroup Manager. • Ensure CAD data integrity, versioning, and compliance with organizational modeling standards. • Educational qualification: • Experience : • 5 • Mandatory/requires Skills : • Preferred Skills :",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-11-09",
+    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000160601208",
+    "dedup_hash": "ba0be25499a3",
+    "role": "Backend Engineer",
+    "city": "Pune",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Pune' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-035",
+    "title": "BGSW_2026_Windchill PLM Support",
+    "company": "Bosch",
+    "location": "pune, India",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160601748",
+    "source": "Bosch (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "Roles & Responsibilities : • Provide first-line support for Windchill users across the organization. • Assist users with workspaces, CAD data management, lifecycles, workflows, and version control. • Support Windchill administrative tasks: • User provisioning and access rights • Object lifecycle configuration • Promotion requests and change management • Container/project setup • Monitor system performance and escalate issues to the PLM admin or vendor when required. • Participate in Windchill upgrades, patches, testing, and validation activities. • Key skillset: • -Very good knowledge of the Atlas Copco Business Echo system • -Ability to govern and develop our usage of the ticket system Atla",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-11-09",
+    "canonical_url": "https://jobs.smartrecruiters.com/BoschGroup/744000160601748",
+    "dedup_hash": "657f65c93c6b",
+    "role": "Backend Engineer",
+    "city": "Pune",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Pune' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-040",
     "title": "Account Executive",
     "company": "Databricks",
     "location": "Bengaluru, India; Mumbai, India",
@@ -2956,7 +2877,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-043",
+    "id": "beep-job-041",
     "title": "Deployment Strategist",
     "company": "Databricks",
     "location": "India",
@@ -2982,7 +2903,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-045",
+    "id": "beep-job-043",
     "title": "Sales Specialist - Lakebase",
     "company": "Databricks",
     "location": "Bengaluru, India; Mumbai, India",
@@ -3006,7 +2927,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-046",
+    "id": "beep-job-044",
     "title": "Software Engineer (Infrastructure)",
     "company": "Databricks",
     "location": "Bengaluru, India",
@@ -3032,7 +2953,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-047",
+    "id": "beep-job-045",
     "title": "Strategic Core Account Executive - Conglomerates",
     "company": "Databricks",
     "location": "Bengaluru, India; Mumbai, India",
@@ -3056,7 +2977,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-048",
+    "id": "beep-job-046",
     "title": "Sales Engineer",
     "company": "Druva",
     "location": "Pune, Maharashtra, India",
@@ -3082,7 +3003,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-055",
+    "id": "beep-job-054",
     "title": "Software Development Engineer for Test",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3108,7 +3029,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-056",
+    "id": "beep-job-055",
     "title": "Analytics Consultant",
     "company": "Experian",
     "location": "Mumbai, India",
@@ -3134,7 +3055,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-057",
+    "id": "beep-job-056",
     "title": "Application Support Analyst",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3160,7 +3081,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-058",
+    "id": "beep-job-057",
     "title": "BI Developer (Oracle Apex)",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3186,7 +3107,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-059",
+    "id": "beep-job-058",
     "title": "Demand & Software Asset management Specialist II",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3212,7 +3133,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-060",
+    "id": "beep-job-059",
     "title": "Information Security Analyst",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3238,7 +3159,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-061",
+    "id": "beep-job-060",
     "title": "Operations Engineer - SailPoint Identity Security Cloud (ISC)",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3263,7 +3184,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-062",
+    "id": "beep-job-061",
     "title": "Risk Analyst – Data Science & Analytics",
     "company": "Experian",
     "location": "Mumbai, India",
@@ -3289,7 +3210,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-063",
+    "id": "beep-job-062",
     "title": "Sales Specialist",
     "company": "Experian",
     "location": "Mumbai, India",
@@ -3315,7 +3236,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-064",
+    "id": "beep-job-063",
     "title": "Security Vulnerability Analyst",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3341,7 +3262,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-065",
+    "id": "beep-job-064",
     "title": "Servicenow Configuration Analyst",
     "company": "Experian",
     "location": "Hyderabad, India",
@@ -3367,7 +3288,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-073",
+    "id": "beep-job-071",
     "title": "Deal Desk Strategist",
     "company": "Freshworks",
     "location": "Chennai, India",
@@ -3393,7 +3314,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-082",
+    "id": "beep-job-080",
     "title": "Associate - Influencer Marketing",
     "company": "Groww",
     "location": "Bengaluru-VTP, India",
@@ -3419,7 +3340,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-084",
+    "id": "beep-job-082",
     "title": "Creative Illustrator",
     "company": "Groww",
     "location": "Bengaluru-VTP, India",
@@ -3445,7 +3366,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-085",
+    "id": "beep-job-083",
     "title": "Finance Content Creator",
     "company": "Groww",
     "location": "Bengaluru, India",
@@ -3471,7 +3392,33 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-086",
+    "id": "beep-job-084",
+    "title": "Finance Content Writer - Mutual Funds & Wealth Advisory",
+    "company": "Groww",
+    "location": "Bengaluru, India",
+    "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5052631101",
+    "source": "Groww (Greenhouse ATS)",
+    "ats_type": "Greenhouse ATS",
+    "description": "About Groww: • We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer obsession is in our DNA. Every product, every design, every algorithm down to the tiniest detail is executed keeping the customers’ needs and convenience in mind. Our people are our greatest strength. Everyone at Groww is driven by ownership, customer-centricity, integrity and the passion to constantly challenge the status quo. • Are you as passionate about defying conventions and creating something extraordinary as we are? Let’s chat. • Our Vision • Every i",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5052631101",
+    "dedup_hash": "95795229dcfe",
+    "role": "Non-Tech / Operations",
+    "city": "Bengaluru",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Bengaluru' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-085",
     "title": "Portfolio Specialist - Wealth",
     "company": "Groww",
     "location": "Bengaluru-VTP, India",
@@ -3497,7 +3444,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-087",
+    "id": "beep-job-086",
     "title": "Product Research Specialist (W from Groww)",
     "company": "Groww",
     "location": "Bengaluru-VTP, India",
@@ -3523,7 +3470,33 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-097",
+    "id": "beep-job-087",
+    "title": "Surveillance Associate",
+    "company": "Groww",
+    "location": "Mumbai, India",
+    "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
+    "source": "Groww (Greenhouse ATS)",
+    "ats_type": "Greenhouse ATS",
+    "description": "About Groww: • We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer obsession is in our DNA. Every product, every design, every algorithm down to the tiniest detail is executed keeping the customers’ needs and convenience in mind. Our people are our greatest strength. Everyone at Groww is driven by ownership, customer-centricity, integrity and the passion to constantly challenge the status quo. • Are you as passionate about defying conventions and creating something extraordinary as we are? Let’s chat. • Our Vision • Every i",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
+    "dedup_hash": "9babb0eab7f1",
+    "role": "Backend Engineer",
+    "city": "Mumbai",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Mumbai' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-096",
     "title": "Account Executive",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3549,7 +3522,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-098",
+    "id": "beep-job-097",
     "title": "Associate Account Executive (SMB - US)",
     "company": "Hevo Data",
     "location": "Bengaluru, India",
@@ -3575,7 +3548,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-099",
+    "id": "beep-job-098",
     "title": "Associate SDE",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3601,7 +3574,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-102",
+    "id": "beep-job-101",
     "title": "Business Development Representative (US)",
     "company": "Hevo Data",
     "location": "Bengaluru, India",
@@ -3627,7 +3600,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-103",
+    "id": "beep-job-102",
     "title": "Customer Data engineer",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3653,7 +3626,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-104",
+    "id": "beep-job-103",
     "title": "Customer Experience Engineer",
     "company": "Hevo Data",
     "location": "Pune, Maharashtra",
@@ -3679,7 +3652,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-105",
+    "id": "beep-job-104",
     "title": "Growth Specialist",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3705,7 +3678,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-106",
+    "id": "beep-job-105",
     "title": "SDE I",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3731,7 +3704,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-109",
+    "id": "beep-job-108",
     "title": "Solution Engineer (Post-sales)",
     "company": "Hevo Data",
     "location": "Pune, Maharashtra",
@@ -3757,7 +3730,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-111",
+    "id": "beep-job-110",
     "title": "Solutions Engineer",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3783,7 +3756,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-112",
+    "id": "beep-job-111",
     "title": "Strategy & Ops (Founder's Office)",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3809,7 +3782,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-113",
+    "id": "beep-job-112",
     "title": "Tech Recruiter",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3835,7 +3808,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-114",
+    "id": "beep-job-113",
     "title": "Technical Writer",
     "company": "Hevo Data",
     "location": "Bangalore, India",
@@ -3861,7 +3834,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-115",
+    "id": "beep-job-114",
     "title": "Applied Scientist III",
     "company": "InMobi",
     "location": "Bangalore",
@@ -3887,7 +3860,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-116",
+    "id": "beep-job-115",
     "title": "Consultant- Global Business Operations",
     "company": "InMobi",
     "location": "Bangalore",
@@ -3913,7 +3886,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-117",
+    "id": "beep-job-116",
     "title": "Machine Learning Engineer II - Backend",
     "company": "InMobi",
     "location": "Bengaluru",
@@ -3939,7 +3912,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-118",
+    "id": "beep-job-117",
     "title": "Practice Counsel",
     "company": "InMobi",
     "location": "Bangalore",
@@ -3965,7 +3938,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-119",
+    "id": "beep-job-118",
     "title": "SDE II - AI",
     "company": "InMobi",
     "location": "Bangalore",
@@ -3991,7 +3964,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-120",
+    "id": "beep-job-119",
     "title": "AM/M - Risk Analytics - User Lending",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -4017,7 +3990,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-121",
+    "id": "beep-job-120",
     "title": "Data Scientist III",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -4043,7 +4016,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-123",
+    "id": "beep-job-122",
     "title": "Executive Assistant",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -4069,7 +4042,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-124",
+    "id": "beep-job-123",
     "title": "Security Engineer III - Infra Security",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -4095,7 +4068,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-125",
+    "id": "beep-job-124",
     "title": "Security Engineer IV",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -4121,7 +4094,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-126",
+    "id": "beep-job-125",
     "title": "Software Development Engineer III Data",
     "company": "Meesho",
     "location": "Bangalore, Karnataka",
@@ -4147,7 +4120,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-129",
+    "id": "beep-job-128",
     "title": "AI Product Engineer",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra, Bengaluru, Karnataka",
@@ -4173,7 +4146,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-130",
+    "id": "beep-job-129",
     "title": "Customer Success Engineer - II",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra",
@@ -4199,7 +4172,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-131",
+    "id": "beep-job-130",
     "title": "Learning Consultant",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra",
@@ -4225,7 +4198,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-132",
+    "id": "beep-job-131",
     "title": "SDE-III",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra, Bengaluru, Karnataka",
@@ -4251,7 +4224,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-133",
+    "id": "beep-job-132",
     "title": "SME Engineer IT",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra",
@@ -4277,7 +4250,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-134",
+    "id": "beep-job-133",
     "title": "Security and Automation Engineer",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra",
@@ -4303,7 +4276,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-135",
+    "id": "beep-job-134",
     "title": "Specialist, Information Security and Privacy",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra, Bengaluru, Karnataka",
@@ -4329,7 +4302,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-136",
+    "id": "beep-job-135",
     "title": "Account Development Representative",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4353,7 +4326,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-138",
+    "id": "beep-job-137",
     "title": "Application Engineer",
     "company": "MongoDB",
     "location": "Bengaluru",
@@ -4377,7 +4350,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-139",
+    "id": "beep-job-138",
     "title": "Associate Recruiter",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4403,7 +4376,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-140",
+    "id": "beep-job-139",
     "title": "Associate TSE",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4427,7 +4400,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-141",
+    "id": "beep-job-140",
     "title": "Business Systems Analyst 3",
     "company": "MongoDB",
     "location": "Bengaluru; Gurugram",
@@ -4453,7 +4426,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-142",
+    "id": "beep-job-141",
     "title": "Cloud Operations Engineer",
     "company": "MongoDB",
     "location": "Bengaluru",
@@ -4479,7 +4452,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-143",
+    "id": "beep-job-142",
     "title": "Contract Technical Recruiter",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4505,7 +4478,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-144",
+    "id": "beep-job-143",
     "title": "Enterprise Account Executive, Growth (Central Ministries)",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4530,7 +4503,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-145",
+    "id": "beep-job-144",
     "title": "Forward Deployed Engineer, Industry Solutions",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4554,7 +4527,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-146",
+    "id": "beep-job-145",
     "title": "Real Estate Analyst",
     "company": "MongoDB",
     "location": "Bengaluru; Gurugram",
@@ -4578,7 +4551,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-147",
+    "id": "beep-job-146",
     "title": "Salesforce Developer III",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4602,7 +4575,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-148",
+    "id": "beep-job-147",
     "title": "Software Engineer 3",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4627,30 +4600,6 @@
   },
   {
     "id": "beep-job-150",
-    "title": "Software Engineer 3, AI Framework Integrations",
-    "company": "MongoDB",
-    "location": "Gurugram",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8127772",
-    "source": "MongoDB (Official Portal)",
-    "ats_type": "Official Portal",
-    "description": "AI frameworks like LangChain, LlamaIndex, and n8n are quickly becoming the default way developers build with AI — and MongoDB wants to be the data platform that shows up everywhere they build. As part of the AI Builders Experience (ABX) org, we're standing up a brand new engineering team in Gurugram to make that happen, and we're looking for Software Engineers to be among its founding members. • The team owns the connective layer between MongoDB and third-party AI frameworks, platforms, and tools — the integrations that let developers use MongoDB effectively with the AI stack they've already chosen. That means shipping into some of the fastest-moving open-source ecosystems in tech, working m",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-09-11",
-    "canonical_url": "https://www.mongodb.com/careers/job?gh_jid=8127772",
-    "dedup_hash": "7406cb00b625",
-    "role": "Data & AI / ML",
-    "city": "Other India",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "MongoDB"
-    ],
-    "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Other India' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-152",
     "title": "Talent Discovery Sourcer",
     "company": "MongoDB",
     "location": "Gurugram",
@@ -4674,31 +4623,31 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-153",
+    "id": "beep-job-151",
     "title": "Technical Services Engineer",
     "company": "MongoDB",
-    "location": "Bengaluru; Gurugram",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8383063",
+    "location": "Gurugram",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650",
     "source": "MongoDB (Official Portal)",
     "ats_type": "Official Portal",
-    "description": "MongoDB Technical Services partners with customers to help them successfully run MongoDB in production. Our globally distributed organization provides 24x7x365 support through a follow-the-sun model, combining deep technical expertise with a strong commitment to customer outcomes. • The Role • MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB ecosystem problems. Technical Service Engineers are experts in the entire MongoDB ecosystem - database server, drivers, cloud and infrastructure. This also includes services such as Atlas (database as a",
+    "description": "MongoDB Technical Services partners with customers to help them successfully run MongoDB in production. Our globally distributed organization provides 24x7x365 support through a follow-the-sun model, combining deep technical expertise with a strong commitment to customer outcomes. • The role • MongoDB Technical Services Engineers use their exceptional problem solving and customer service skills, along with their deep technical experience, to advise customers and to solve their complex MongoDB ecosystem problems. Technical Service Engineers are experts in the entire MongoDB ecosystem - database server, drivers, cloud and infrastructure. This also includes services such as Atlas (database as a",
     "job_type": "Full-time Fresher",
     "experience_level": "0-1 YOE",
     "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-12",
-    "canonical_url": "https://www.mongodb.com/careers/job?gh_jid=8383063",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://www.mongodb.com/careers/job?gh_jid=8461650",
     "dedup_hash": "93af75be7bf7",
     "role": "Backend Engineer",
-    "city": "Bengaluru",
+    "city": "Other India",
     "stipend_salary": "₹7 - 16 LPA",
     "skills": [
       "MongoDB"
     ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Other India' based on detected location match.",
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-155",
+    "id": "beep-job-153",
     "title": "Technical Services Engineer (Weekend working)",
     "company": "MongoDB",
     "location": "Bengaluru",
@@ -4722,7 +4671,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-156",
+    "id": "beep-job-154",
     "title": "AI Analyst, BI",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -4746,7 +4695,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-158",
+    "id": "beep-job-156",
     "title": "Analyst, Employee Experience",
     "company": "NielsenIQ",
     "location": "Vadodara, GJ, India",
@@ -4772,7 +4721,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-159",
+    "id": "beep-job-157",
     "title": "Associate Data Scientist",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -4798,7 +4747,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-160",
+    "id": "beep-job-158",
     "title": "Associate Software Engineer (Java, spring boot, devops, AKS, Cloud)",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -4826,31 +4775,57 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-161",
-    "title": "Cartographer",
+    "id": "beep-job-159",
+    "title": "Associate Support Specialist",
     "company": "NielsenIQ",
-    "location": "Vadodara, GJ, India",
-    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000159370550",
+    "location": "Pune, MH, India",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165930584",
     "source": "NielsenIQ (SmartRecruiters)",
     "ats_type": "SmartRecruiters",
-    "description": "Accountable for flawless execution of Carto activities, including non-BAU validations (RRES/Adhoc projects) and data collection queries, ensuring accurate and actionable information. • Improve harmonization and enable better engagement between GDA, GO, and Data Science teams during daily interactions. • Support the Carto Manager/Leader in eliminating redundancies, reducing manual processes, and enabling rapid response to business demands to achieve an optimized end-to-end operations model. • Participate in regional and global initiatives from GDA and other functions as required. • Investigate data inquiries and challenges with local teams, collaborating with stakeholders to identify root cau",
+    "description": "About Job • The Associate Support Specialist will serve as the first point of contact for IT support within the organization. This role involves providing Level 1 technical assistance to end-users, resolving incidents, and fulfilling service requests in alignment with agreed Service Level Agreements (SLAs). The ideal candidate should possess strong troubleshooting skills, customer service orientation, and the ability to work in a fast-paced environment. • Responsibilities • Act as the initial point of contact for IT-related issues via phone, email, chat, or ticketing system. • Diagnose and resolve Level 1 technical issues related to hardware, software, operating systems (Windows, MacOS), and",
     "job_type": "Full-time Fresher",
     "experience_level": "0-1 YOE",
     "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-03",
-    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000159370550",
-    "dedup_hash": "929c5d261920",
-    "role": "Backend Engineer",
-    "city": "Other India",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165930584",
+    "dedup_hash": "4f7ff4dcedd6",
+    "role": "Non-Tech / Operations",
+    "city": "Pune",
     "stipend_salary": "₹7 - 16 LPA",
     "skills": [
-      "Go"
+      "JavaScript",
+      "React",
+      "Node.js"
     ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Other India' based on detected location match.",
+    "reasoning": "Tagged as 'Non-Tech / Operations' based on title keywords and 'Pune' based on detected location match.",
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-162",
+    "id": "beep-job-160",
+    "title": "Data Engineer",
+    "company": "NielsenIQ",
+    "location": "Chennai, TN, India",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165938760",
+    "source": "NielsenIQ (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "You’ll Build Tech That Empowers Global Businesses • The Mtrix Engineering team at NielsenIQ builds and operates data-intensive platforms and business applications that support large-scale data processing and analytics. • Help build the data pipelines that supply Mtrix applications and analytics. You’ll implement ingestion and transformation tasks within established designs and learn how the team operates data workloads in production. • Roles and Responsibilities • Implement PySpark transformations for defined datasets and pipeline steps. • Read from and write to Apache Iceberg tables using established schema and partitioning conventions. • Use PostgreSQL to retrieve and validate data and sup",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165938760",
+    "dedup_hash": "f5c24a7a23cd",
+    "role": "Data & AI / ML",
+    "city": "Chennai",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "PostgreSQL"
+    ],
+    "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Chennai' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-161",
     "title": "E2E Project Coordinator",
     "company": "NielsenIQ",
     "location": "Mumbai, MH, India",
@@ -4876,7 +4851,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-163",
+    "id": "beep-job-162",
     "title": "Engineer, Collaboration Infrastructure (Active Directory, Entra ID and PowerShell)",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -4903,32 +4878,6 @@
   },
   {
     "id": "beep-job-164",
-    "title": "Engineer, IAM with GCP & Azure (must have)",
-    "company": "NielsenIQ",
-    "location": "Chennai, TN, India",
-    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163536757",
-    "source": "NielsenIQ (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Engineer, IAM, Chennai/Pune • We are looking for an Identity & Access Governance Engineer with strong experience in cloud identity governance, modern authentication and enterprise IGA. The ideal candidate will bring strong expertise in Microsoft Entra ID or comparable cloud identity platforms, with experience across access governance, Conditional Access, SSO/federation, MFA, passwordless authentication, hybrid identity and application integrations. A solid understanding of SailPoint and identity lifecycle governance is required. The role will also contribute to identity modernization, NHI governance, automation and AI-powered IAM capabilities. • Responsibilities: • Cloud Identity & Governanc",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-24",
-    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163536757",
-    "dedup_hash": "c1fbae966c9c",
-    "role": "Backend Engineer",
-    "city": "Chennai",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Chennai' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-166",
     "title": "Expert (Azure Data Factory, Fabric and SQL preferred)",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -4952,7 +4901,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-167",
+    "id": "beep-job-165",
     "title": "Expert - EU RD",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -4978,7 +4927,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-168",
+    "id": "beep-job-166",
     "title": "Expert, NIQ One Platform",
     "company": "NielsenIQ",
     "location": "Gurgoan, India",
@@ -5004,7 +4953,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-169",
+    "id": "beep-job-167",
     "title": "Image Procurement Specialist",
     "company": "NielsenIQ",
     "location": "Gurgaon, HR, India",
@@ -5030,7 +4979,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-170",
+    "id": "beep-job-168",
     "title": "Jr. Customer Support Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5056,7 +5005,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-171",
+    "id": "beep-job-169",
     "title": "Order Management Specialist",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5082,7 +5031,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-173",
+    "id": "beep-job-171",
     "title": "Research Analyst",
     "company": "NielsenIQ",
     "location": "Mumbai, MH, India",
@@ -5108,7 +5057,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-174",
+    "id": "beep-job-172",
     "title": "Research Associate",
     "company": "NielsenIQ",
     "location": "Vadodara, GJ, India",
@@ -5134,7 +5083,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-175",
+    "id": "beep-job-173",
     "title": "Research Executive- CS II",
     "company": "NielsenIQ",
     "location": "Mumbai, MH, India",
@@ -5160,7 +5109,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-176",
+    "id": "beep-job-174",
     "title": "Revenue Associate",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5186,7 +5135,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-177",
+    "id": "beep-job-175",
     "title": "SME - Collections",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5212,7 +5161,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-178",
+    "id": "beep-job-176",
     "title": "Sales & Commission Data Governance Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5238,7 +5187,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-179",
+    "id": "beep-job-177",
     "title": "Sales Business Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5264,7 +5213,33 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-180",
+    "id": "beep-job-178",
+    "title": "Senio Data Engineer",
+    "company": "NielsenIQ",
+    "location": "Chennai, TN, India",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165936379",
+    "source": "NielsenIQ (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "You’ll Build Tech That Empowers Global Businesses • The Mtrix Engineering team at NielsenIQ builds and operates data-intensive platforms and business applications that support large-scale data processing and analytics. • Design and lead the delivery of distributed data pipelines for Mtrix’s data processing and analytics platforms. You’ll stay hands-on with complex pipeline changes, guide other engineers, and own the reliability of the workloads you deliver. • Roles and Responsibilities • Design distributed PySpark pipelines for batch ingestion, transformation and delivery to downstream consumers. • Define Apache Iceberg table schemas, partitioning and maintenance practices as data volumes gr",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165936379",
+    "dedup_hash": "643796eb5f23",
+    "role": "Data & AI / ML",
+    "city": "Chennai",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "Python",
+      "SQL",
+      "Git"
+    ],
+    "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Chennai' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-179",
     "title": "Software Engineer",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -5289,7 +5264,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-181",
+    "id": "beep-job-180",
     "title": "Software Engineer (Core Python, PLSQL)",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -5308,6 +5283,32 @@
     "stipend_salary": "₹7 - 16 LPA",
     "skills": [
       "Python"
+    ],
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Chennai' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-181",
+    "title": "Software Engineer (Node.js, Java, Spring Boot)",
+    "company": "NielsenIQ",
+    "location": "Chennai, TN, India",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165914569",
+    "source": "NielsenIQ (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "The Mtrix Engineering team at NielsenIQ builds and operates data-intensive platforms and business applications that support large-scale data processing and analytics. • Develop backend features for Mtrix applications and data workflows. You’ll implement well-defined changes in Node.js and Java with Spring Boot, and learn how the team tests, releases and supports its services. • Roles and Responsibilities • Implement REST endpoints and service components in existing Node.js and Spring Boot applications. • Follow established API contracts and conventions for validation, errors and logging. • Develop well-defined fixes and enhancements for services that support Mtrix data workflows. • Write uni",
+    "job_type": "Full-time Fresher",
+    "experience_level": "0-1 YOE",
+    "salary_raw": "₹7 - 16 LPA",
+    "posted_at": "2026-12-08",
+    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165914569",
+    "dedup_hash": "60aa22e8e27b",
+    "role": "Backend Engineer",
+    "city": "Chennai",
+    "stipend_salary": "₹7 - 16 LPA",
+    "skills": [
+      "Java",
+      "Node.js",
+      "Spring Boot"
     ],
     "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Chennai' based on detected location match.",
     "tagger_engine": "heuristic_fallback"
@@ -5361,7 +5362,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-184",
+    "id": "beep-job-185",
     "title": "Support Specialist",
     "company": "NielsenIQ",
     "location": "Chennai, TN, India",
@@ -5387,7 +5388,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-185",
+    "id": "beep-job-186",
     "title": "Task Specialist",
     "company": "NielsenIQ",
     "location": "Mumbai, MH, India",
@@ -5413,7 +5414,7 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-186",
+    "id": "beep-job-187",
     "title": "Technical Support Specialist",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5875,29 +5876,29 @@
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-072",
-    "title": "Security Engineer Intern (Immediate Joiner / 2025)",
-    "company": "FamPay",
-    "location": "Bengaluru",
+    "id": "beep-job-088",
+    "title": "AI Researcher Intern (Immediate Joiner / 2025)",
+    "company": "HackerRank",
+    "location": "Onsite in Bangalore",
     "url": "https://different-source.com/job/xyz",
-    "source": "FamPay (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "About Fam (previously FamPay)\n \nFam is India's first payments app for everyone above 11. FamApp helps make online and offline payments through UPI and FamCard. We are on a mission to raise a new, financially aware generation, and drive 250 million+ youngest users in India to kickstart their financial journey super early in their life.\n \nFounded in 2019 by IIT Roorkee alumni, Fam is backed by some of the most respected investors around the world like Elevation Capital, Y-Combinator, Peak XV (Sequoia Capital) India, Venture Highway, Global Founder’s Capital and the likes of Kunal Shah, Amrish Rao as angel investors.\n \nAbout the Role\n \nWe are looking for a Security Enthusiast who thinks like a ",
+    "source": "HackerRank (Greenhouse ATS)",
+    "ats_type": "Greenhouse ATS",
+    "description": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next. • Software has entered an era where humans and AI build side by side. As this shift accelerates, the definition of strong technical talent is changing. We give companies better ways to identify and invest in next-generation skills. • People at HackerRank care deeply about the impact of their work and sweat the small details so our customers can be wildly successful with products they genuinely love to use. We move wi",
     "job_type": "Internship",
     "experience_level": "0 YOE",
     "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
-    "posted_at": "2026-09-23",
+    "posted_at": "2026-10-28",
     "canonical_url": "https://different-source.com/job/xyz",
-    "dedup_hash": "8ad02f00f20c",
-    "role": "Backend Engineer",
+    "dedup_hash": "651868632208",
+    "role": "Data & AI / ML",
     "city": "Bengaluru",
     "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
     "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
+      "Python",
+      "SQL",
+      "Git"
     ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
+    "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Bengaluru' based on detected location match.",
     "tagger_engine": "heuristic_fallback"
   }
 ]

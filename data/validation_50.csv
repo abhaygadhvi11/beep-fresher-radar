@@ -1,8 +1,8 @@
 ID,Company,Job Title,Raw Location,Ground Truth Role,Predicted Role,Role Match?,Ground Truth City,Predicted City,City Match?,Both Correct?,Notes / Edge Case Analysis
 1,FamPay,Security Engineer Intern,Bengaluru,Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 2,Databricks,SAP Functional SME,"Bengaluru, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-3,Groww,Content - Intern,"Bengaluru, India",Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-4,Hevo Data,Associate Software Development Engineer (SDE) Intern,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+3,Hevo Data,Associate Software Development Engineer (SDE) Intern,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+4,Meesho,Data Scientist III (Team- Valmo),"Bangalore, Karnataka",Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 5,FamPay,Data Analyst,Bengaluru,Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 6,FamPay,People Operations Associate,Bengaluru,Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 7,FamPay,QA Engineer- 1,Bengaluru,QA / Testing,QA / Testing,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
@@ -18,25 +18,25 @@ ID,Company,Job Title,Raw Location,Ground Truth Role,Predicted Role,Role Match?,G
 17,Paytm,GM/DGM - Telco Sales (Africa & LATAM  Markets),"Noida, Uttar Pradesh",Non-Tech / Operations,Non-Tech / Operations,YES,Delhi NCR,Delhi NCR,YES,YES,Clean exact match
 18,Paytm,Growth Management & Analytics- Recharges & Utilities I Exp- 4-6 Years,"Noida, Uttar Pradesh, Gurugram, Haryana, Bangalore, Karnataka",Data & AI / ML,Data & AI / ML,YES,Delhi NCR,Delhi NCR,YES,YES,Clean exact match
 19,Paytm,HR Business Partner - Noida,"Noida, Uttar Pradesh",Non-Tech / Operations,Non-Tech / Operations,YES,Delhi NCR,Delhi NCR,YES,YES,Clean exact match
-20,Bosch,2026/02: HW Developer for Electronic Control Unit,"bengaluru, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-21,Bosch,Application Engineering ADAS,"bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-22,Bosch,"Application SW Dev Experts, Matlab Modelling","bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-23,Bosch,Audio techstack: Automotive Android and QNX developer,"bangalore, India",Mobile App Developer,Mobile App Developer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-24,Bosch,BGSW_2026_SAP_PDM_Consultant,"bangalore, India",Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-25,Databricks,Forward Deployed Engineer (FDE),Remote - India,Backend Engineer,Backend Engineer,YES,Remote,Remote,YES,YES,Clean exact match
-26,Databricks,Sales Specialist - Lakebase,"Bengaluru, India; Mumbai, India",Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-27,Experian,Application Support Analyst,"Hyderabad, India",Data & AI / ML,Data & AI / ML,YES,Hyderabad,Hyderabad,YES,YES,Clean exact match
-28,Hevo Data,Account Executive,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-29,Hevo Data,Strategy & Ops (Founder's Office),"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-30,InMobi,Consultant- Global Business Operations,Bangalore,Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-31,Meesho,Security Engineer IV,"Bangalore, Karnataka",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-32,Meesho,Software Development Engineer III Data,"Bangalore, Karnataka",Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-33,Mindtickle,Learning Consultant,"Pune, Maharashtra",Non-Tech / Operations,Non-Tech / Operations,YES,Pune,Pune,YES,YES,Clean exact match
-34,MongoDB,Associate Recruiter,Gurugram,Backend Engineer,Backend Engineer,YES,Other India,Other India,YES,YES,Clean exact match
-35,MongoDB,Cloud Operations Engineer,Bengaluru,DevOps / Cloud,DevOps / Cloud,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-36,MongoDB,Software Engineer 3,Gurugram,Backend Engineer,Backend Engineer,YES,Other India,Other India,YES,YES,Clean exact match
-37,NielsenIQ,"Associate Software Engineer (Java, spring boot, devops, AKS, Cloud)","Pune, MH, India",DevOps / Cloud,DevOps / Cloud,YES,Pune,Pune,YES,YES,Clean exact match
-38,NielsenIQ,Associate Support Specialist,"Pune, MH, India",Non-Tech / Operations,Non-Tech / Operations,YES,Pune,Pune,YES,YES,Clean exact match
+20,Rubrik,Software Engineer - UI Test,"Bangalore, India",QA / Testing,QA / Testing,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+21,Bosch,AMS_Senior_Associate_Ban,"bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+22,Bosch,AWS SaaS Dev_Java_6 to 9yrs_RA,"hosur road bangalore, India",Backend Engineer,DevOps / Cloud,NO,Bengaluru,Bengaluru,YES,NO,Role mismatch: predicted 'DevOps / Cloud' vs GT 'Backend Engineer' (ambiguous title)
+23,Bosch,Application Engineering ADAS,"bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+24,Bosch,Audio techstack: Automotive Android and QNX developer,"bangalore, India",Mobile App Developer,Mobile App Developer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+25,Databricks,"AI Engineer, AI FDE","Bengaluru, India",Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+26,Databricks,Account Executive,"Bengaluru, India; Mumbai, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+27,Druva,Sales Engineer,"Pune, Maharashtra, India",Non-Tech / Operations,Non-Tech / Operations,YES,Pune,Pune,YES,YES,Clean exact match
+28,Groww,Portfolio Specialist - Wealth,"Bengaluru-VTP, India",Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+29,Hevo Data,SDE I,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+30,Hevo Data,Tech Recruiter,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+31,Meesho,Data Scientist III,"Bangalore, Karnataka",Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+32,Meesho,Executive Assistant,"Bangalore, Karnataka",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+33,Meesho,Software Development Engineer III Data,"Bangalore, Karnataka",Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+34,MongoDB,Account Development Representative,Gurugram,Backend Engineer,Backend Engineer,YES,Other India,Other India,YES,YES,Clean exact match
+35,MongoDB,Associate Recruiter,Gurugram,Backend Engineer,Backend Engineer,YES,Other India,Other India,YES,YES,Clean exact match
+36,MongoDB,Real Estate Analyst,Bengaluru; Gurugram,Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+37,MongoDB,Technical Services Engineer,Bengaluru,Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+38,MongoDB,Technical Services Engineer (Weekend working),Bengaluru,Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 39,NielsenIQ,Digital Content & Learning Technology Specialist,"Pune, MH, India",Non-Tech / Operations,Non-Tech / Operations,YES,Pune,Pune,YES,YES,Clean exact match
 40,NielsenIQ,FP&A Analyst,"Pune, MH, India",Data & AI / ML,Data & AI / ML,YES,Pune,Pune,YES,YES,Clean exact match
 41,NielsenIQ,HR Shared Service Employee Experience Specialist,"Pune, MH, India",Non-Tech / Operations,Non-Tech / Operations,YES,Pune,Pune,YES,YES,Clean exact match
@@ -46,6 +46,6 @@ ID,Company,Job Title,Raw Location,Ground Truth Role,Predicted Role,Role Match?,G
 45,Okta,"Enterprise Account Executive, Delhi","New Delhi, India",Backend Engineer,Backend Engineer,YES,Delhi NCR,Delhi NCR,YES,YES,Clean exact match
 46,Okta,People Operations Specialist (Payroll & Compensation ),Bengaluru,Non-Tech / Operations,Non-Tech / Operations,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 47,Pure Storage,Buyer,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
-48,Pure Storage,GTM Integration Developer - Boomi,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
+48,Pure Storage,G&A recruiter,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 49,Pure Storage,ServiceNow Business System Analyst,"Bangalore, India",Data & AI / ML,Data & AI / ML,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match
 50,Pure Storage,ServiceNow Platform Support,"Bangalore, India",Backend Engineer,Backend Engineer,YES,Bengaluru,Bengaluru,YES,YES,Clean exact match

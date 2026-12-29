@@ -182,6 +182,32 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
+    "id": "beep-job-120",
+    "title": "Software Development Engineer -Intern",
+    "company": "Mindtickle",
+    "location": "Pune, Maharashtra",
+    "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
+    "source": "Mindtickle (Lever ATS)",
+    "ats_type": "Lever ATS",
+    "description": "Software Development Engineer - Intern\nJob Overview\nAs a Software Development Engineer - Intern, you will collaborate with our team of experienced software developers to design, build, operate, and continuously improve our cutting-edge software products. You'll have the opportunity to work on customer-facing, revenue-generating products and hone your skills in a fun and supportive environment.\nWe're looking for someone who is curious about what makes a great product, has an eye for what could be better, and is excited to build things that people genuinely enjoy using. We value the enthusiasm to explore, experiment, and bring ideas to life.\nWe build the way modern teams do: AI coding tools ar",
+    "job_type": "Internship",
+    "experience_level": "0 YOE",
+    "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
+    "posted_at": "2026-12-20",
+    "canonical_url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
+    "dedup_hash": "08d36200371a",
+    "role": "Backend Engineer",
+    "city": "Pune",
+    "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Pune' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
     "id": "beep-job-137",
     "title": "Software Engineer 3 - Enterprise Architecture",
     "company": "MongoDB",
@@ -259,7 +285,33 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-161",
+    "id": "beep-job-154",
+    "title": "Expert (Quality Control/Process Improvement)",
+    "company": "NielsenIQ",
+    "location": "Gurgaon, HR, India",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169041939",
+    "source": "NielsenIQ (SmartRecruiters)",
+    "ats_type": "SmartRecruiters",
+    "description": "Act as an expert in internal processes and procedures, responsible for continuously enhancing efficiency, effectiveness, and flexibility. Take accountability for documenting, reviewing, and implementing Standard Operating Procedures and developing cross-functional, multi-country solutions for issues beyond BAU. Serve as the end-to-end expert, collaborating closely with governance and internal stakeholders to drive aligned, impactful improvements. Proactively identify opportunities to develop and implement AI-driven tools, automation solutions, continuous process improvements, and quality controls to enhance productivity, accuracy, and operational excellence. • Competencies • Data Analysis: A",
+    "job_type": "Internship",
+    "experience_level": "0 YOE",
+    "salary_raw": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
+    "posted_at": "2026-12-27",
+    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169041939",
+    "dedup_hash": "95a06084b0ee",
+    "role": "QA / Testing",
+    "city": "Delhi NCR",
+    "stipend_salary": "Competitive Stipend (₹30,000 - ₹50,000 / mo)",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "reasoning": "Tagged as 'QA / Testing' based on title keywords and 'Delhi NCR' based on detected location match.",
+    "tagger_engine": "heuristic_fallback"
+  },
+  {
+    "id": "beep-job-162",
     "title": "R2R Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -4243,32 +4295,6 @@ window.INITIAL_JOBS = [
   },
   {
     "id": "beep-job-118",
-    "title": "SDE-III",
-    "company": "Mindtickle",
-    "location": "Pune, Maharashtra, Bengaluru, Karnataka",
-    "url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21",
-    "source": "Mindtickle (Lever ATS)",
-    "ats_type": "Lever ATS",
-    "description": "Exciting tech opportunity at Mindtickle (Pune, Maharashtra, Bengaluru, Karnataka). Ideal for college students and freshers.",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-11-24",
-    "canonical_url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21",
-    "dedup_hash": "6f88e830a25a",
-    "role": "Backend Engineer",
-    "city": "Bengaluru",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Bengaluru' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-119",
     "title": "SME Engineer IT",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra",
@@ -4294,7 +4320,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-120",
+    "id": "beep-job-119",
     "title": "Security and Automation Engineer",
     "company": "Mindtickle",
     "location": "Pune, Maharashtra",
@@ -4964,7 +4990,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-154",
+    "id": "beep-job-155",
     "title": "FP&A Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -4990,7 +5016,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-155",
+    "id": "beep-job-156",
     "title": "Jr. Customer Support Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5016,7 +5042,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-156",
+    "id": "beep-job-157",
     "title": "Junior Trainer",
     "company": "NielsenIQ",
     "location": "Vadodara, GJ, India",
@@ -5042,7 +5068,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-157",
+    "id": "beep-job-158",
     "title": "Learning Analytics & Adoption Consultant",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5068,7 +5094,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-158",
+    "id": "beep-job-159",
     "title": "Learning Platform & Customer Education Administrator",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5094,7 +5120,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-159",
+    "id": "beep-job-160",
     "title": "MLOps Engineer",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5120,7 +5146,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-160",
+    "id": "beep-job-161",
     "title": "Order Management Specialist",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5146,7 +5172,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-162",
+    "id": "beep-job-163",
     "title": "Research Analyst",
     "company": "NielsenIQ",
     "location": "Mumbai, MH, India",
@@ -5172,7 +5198,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-163",
+    "id": "beep-job-164",
     "title": "Research Associate",
     "company": "NielsenIQ",
     "location": "Vadodara, GJ, India",
@@ -5198,7 +5224,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-164",
+    "id": "beep-job-165",
     "title": "Research Executive- CS II",
     "company": "NielsenIQ",
     "location": "Mumbai, MH, India",
@@ -5224,7 +5250,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-165",
+    "id": "beep-job-166",
     "title": "Revenue Associate",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5250,7 +5276,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-166",
+    "id": "beep-job-167",
     "title": "Sales & Commission Data Governance Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5276,7 +5302,7 @@ window.INITIAL_JOBS = [
     "tagger_engine": "heuristic_fallback"
   },
   {
-    "id": "beep-job-167",
+    "id": "beep-job-168",
     "title": "Sales Business Analyst",
     "company": "NielsenIQ",
     "location": "Pune, MH, India",
@@ -5299,32 +5325,6 @@ window.INITIAL_JOBS = [
       "Git"
     ],
     "reasoning": "Tagged as 'Data & AI / ML' based on title keywords and 'Pune' based on detected location match.",
-    "tagger_engine": "heuristic_fallback"
-  },
-  {
-    "id": "beep-job-168",
-    "title": "Software Engineer",
-    "company": "NielsenIQ",
-    "location": "Chennai, TN, India",
-    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168857419",
-    "source": "NielsenIQ (SmartRecruiters)",
-    "ats_type": "SmartRecruiters",
-    "description": "Key Responsibilities • ● Lead triage for Sev1 and Sev2 incidents in customer-facing AI products. Quickly establish what is broken, who is affected, and the blast radius; make technical mitigation or fix recommendations and decisions within delegated authority. • ● Maintain service and dependency maps, SLOs, and segmented dashboards across AKS, Azure Monitor, Coralogix, Grafana, and LangSmith. Assess impact by customer, region, feature, and revenue path, clearly stating unknowns and confidence. • ● Deploy and govern AI SRE agents (Azure SRE Agent or similar), MCP-connected tools, and GitHub Copilot coding agents. Accelerate investigation, code-aware root cause analysis, and fix PRs where evid",
-    "job_type": "Full-time Fresher",
-    "experience_level": "0-1 YOE",
-    "salary_raw": "₹7 - 16 LPA",
-    "posted_at": "2026-12-24",
-    "canonical_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168857419",
-    "dedup_hash": "1967c7d26334",
-    "role": "Backend Engineer",
-    "city": "Chennai",
-    "stipend_salary": "₹7 - 16 LPA",
-    "skills": [
-      "JavaScript",
-      "React",
-      "Node.js"
-    ],
-    "reasoning": "Tagged as 'Backend Engineer' based on title keywords and 'Chennai' based on detected location match.",
     "tagger_engine": "heuristic_fallback"
   },
   {
@@ -5820,7 +5820,7 @@ window.INITIAL_JOBS = [
     "title": "ServiceNow Platform Support",
     "company": "Pure Storage",
     "location": "Bangalore, India",
-    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
     "source": "Pure Storage (Greenhouse ATS)",
     "ats_type": "Greenhouse ATS",
     "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. • This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us. • THE ROLE • As a ServiceNow Platform Support Specialist, you will ensure the seamless performance, reliability, and continuous improvement of E",
@@ -5828,7 +5828,7 @@ window.INITIAL_JOBS = [
     "experience_level": "0-1 YOE",
     "salary_raw": "₹7 - 16 LPA",
     "posted_at": "2026-11-03",
-    "canonical_url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
+    "canonical_url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
     "dedup_hash": "435468def30e",
     "role": "Backend Engineer",
     "city": "Bengaluru",
